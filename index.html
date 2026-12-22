@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aagam Jain | AI learning experience designer</title>
+<meta name="claude:search" content="Portfolio website of a learning experience designer who builds AI workflows for L&D teams. Visitors browse case studies with measured results, open live Storyline courses, and read how each project was planned, built and evaluated. Crisp product-launch style with workflow diagrams and metric panels on an aluminium-grey ground with an orange accent.">
+<meta name="description" content="Aagam Jain designs learning and builds the AI workflows behind it, then proves the result in business data.">
+<meta property="og:title" content="Aagam Jain, AI learning experience designer">
+<link rel="canonical" href="https://aagam995.github.io/aagam-jain-portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ff4f00'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aagam995.github.io/aagam-jain-portfolio/og-image.png">
+<meta property="og:image:alt" content="Aagam Jain, AI learning experience designer: portfolio home page">
+<meta property="og:url" content="https://aagam995.github.io/aagam-jain-portfolio/">
+<meta property="og:description" content="Learning experience designer: 40% fewer helpdesk queries, explainer videos in half the time, 4,500+ learners in 80+ countries.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a product launch for one person's system
+   IDEA a precision instrument's spec sheet: the designer's workflow as a machine with labelled stations
+   PICTURE the five-station pipeline, AI and human lanes, with a token travelling the route
+   COLOUR aluminium ground, black ink, white panels, orange pointer for AI steps; night graphite
+   TYPE Geist throughout, weight contrast does the work
+   LAYOUT laptop: headline left, availability readout right, pipeline full width beneath, proof strip; phone: stacked, pipeline vertical */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#111214,#eceef0);--panel:light-dark(#ffffff,#1d1f22);--soft:light-dark(#5b6068,#a2a7ae);--line:light-dark(#cfd2d6,#2e3135);--or:#ff4f00;--or2:light-dark(#b83900,#ff7a3d);--ortint:light-dark(#fff1ea,#2a1a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;font:600 15px Geist,sans-serif;text-decoration:none;border:1px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink)}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+.ct{--or2:light-dark(#ff7a3d,#b83900)}
+[tabindex="-1"]:focus{outline:none}
+.skip{position:absolute;left:-9999px;z-index:10;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px}
+.skip:focus{left:12px;top:12px}
+.tag{display:inline-block;font-size:13px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--soft);white-space:nowrap}
+.st{font-size:13px;font-weight:600;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.st.a{background:var(--ink);color:var(--bg)}.st.p{background:var(--ortint);color:var(--or2)}.st.e{border:1px solid var(--line);color:var(--soft)}
+.note{display:none;border-left:3px solid var(--or);background:var(--ortint);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;max-width:640px}
+.note b{color:var(--or2)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+body.notes .note{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" id="skip" href="#main">Skip to content</a>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:700;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--or);display:inline-block}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;align-items:center}
+.nav a{text-decoration:none;padding:10px 10px;font-size:15px;color:var(--soft)}
+.nav a:hover{color:var(--ink)}
+.tog{min-height:40px;font-size:14px;padding:0 12px}
+body.notes .tog{background:var(--or);border-color:var(--or);color:#111214}
+body.detail .tog{display:none}
+@media(max-width:600px){.nav .tog{display:none}.top .wrap{gap:0 8px}.nav{margin-left:-5px;gap:0}.nav a{padding:10px 5px;font-size:14px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><i></i>Aagam Jain</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Case studies</a>
+    <a href="#live">Live builds</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <button class="btn tog" id="tog" aria-pressed="false" title="Show the design reasoning behind each section">Design notes</button>
+  </nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+<div id="home">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.role{font-weight:600;color:var(--or2);margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:650}
+.lede{font-size:18px;color:var(--soft);margin-top:18px;max-width:58ch}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.read{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:12px}
+.read div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:15px}
+.read div:last-child{border:0;padding:0}
+.read span{color:var(--soft)}
+.read b{font-weight:600;text-align:right}
+.read{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:12px}
+.read div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:15px}
+.read div:last-child{border:0;padding:0}
+.read span{color:var(--soft)}
+.read b{font-weight:600;text-align:right}
+.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#1db954;margin-right:6px;box-shadow:0 0 0 4px color-mix(in srgb,#1db954 22%,transparent)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="top"><div class="wrap">
+  <div class="hero">
+    <div>
+      <p class="role">AI learning experience designer</p>
+      <h1>I design learning, build the AI workflows behind it, and prove it in business data.</h1>
+      <p class="lede">5+ years designing learning for suppliers, auditors, brand teams and member companies across ESG and supply chain, MedTech and BioPharma. I start from evidence, design for the people who will use it, and measure success in fewer support queries, faster production and better learner experience.</p>
+      <div class="ctas"><a class="btn pri" href="#work">See the case studies</a><a class="btn" href="#helpdesk">Read the strongest one</a></div>
+    </div>
+    <div class="read" role="group" aria-label="Availability">
+      <div><span>Status</span><b><i class="live-dot"></i>Open to remote roles</b></div>
+      <div><span>Based in</span><b>Delhi, India</b></div>
+      <div><span>Works on</span><b>UK hours; flexible for US and Europe</b></div>
+      <div><span>Reach</span><b>4,500+ learners, 80+ countries</b></div><div><span>Rating</span><b>4.7 / 5 average effectiveness</b></div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:18px"><b>Objective.</b> In ten seconds a hiring manager knows the role, sees the system, and knows what to click. Two actions only.</p>
+</div></section>
+
+<style>
+.pipe{position:relative;margin-top:clamp(20px,3vw,36px);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.5vw,28px)}
+.pipe h2{font-size:20px;font-weight:600}
+.pipe .sub{color:var(--soft);font-size:15px;margin-top:4px}
+.track{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:26px}
+.rail{position:absolute;left:4%;right:4%;top:21px;height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.rail::after{content:"";position:absolute;top:0;left:-12%;width:12%;height:100%;background:var(--or);border-radius:4px;animation:run 5s linear infinite}
+@keyframes run{to{left:100%}}
+.stn{position:relative;display:grid;gap:10px;align-content:start}
+.node{width:46px;height:46px;border-radius:50%;background:var(--bg);border:4px solid var(--ink);display:grid;place-items:center;font-weight:700;position:relative;z-index:1}
+.stn h3{font-size:17px;font-weight:650}
+.lane{font-size:14px;line-height:1.45;padding:8px 10px;border-radius:8px}
+.lane.ai{background:var(--ortint)}
+.lane.ai b{color:var(--or2)}
+.lane.me{border:1px solid var(--line)}
+@media(max-width:820px){.track{grid-template-columns:minmax(0,1fr);gap:18px;padding-left:4px}.rail{left:24px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.rail::after{left:0;top:-12%;width:100%;height:12%;animation-name:runv}.stn{grid-template-columns:46px minmax(0,1fr);column-gap:14px}.stn h3{align-self:center}.stn .lane{grid-column:2}}
+@keyframes runv{to{top:100%}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="pipe" role="group" aria-label="How I work: five stations">
+    <h2>How I run a project</h2>
+    <p class="sub">Five stations, the same every time. I make the calls at each one, and I've rebuilt the slow parts so they take a fraction of the time.</p>
+    <div class="legend" style="margin-top:10px"><span><i style="border:1px solid var(--soft)"></i>What I own</span><span><i style="background:var(--or)"></i>What I've automated</span></div>
+    <div class="track" id="track"><div class="rail"></div></div>
+  </div>
+  <p class="note" style="margin-top:14px"><b>Sequencing.</b> Five stations, one idea each, so the whole process fits in working memory. Ownership comes first in every station; the tooling sits underneath it.</p>
+</div></section>
+
+<style>
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pf{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:6px;align-content:start;text-decoration:none}
+.pf:hover{border-color:var(--ink)}
+.pf .n{font-size:clamp(30px,3.4vw,42px);font-weight:650;letter-spacing:-.03em;line-height:1}
+.pf .l{font-size:15px}
+.pb{display:grid;gap:4px;margin:6px 0 4px}.pb i{display:block;height:8px;border-radius:3px;background:var(--line)}.pb i.o{background:var(--or)}
+@media(max-width:700px){.proof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="proof" id="proof"></div>
+  <p class="note" style="margin-top:14px"><b>Honest numbers.</b> Each figure says what it is compared against, and the case studies spell out which numbers are measured and which are projected.</p>
+</div></section>
+
+<style>
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sh h2{font-size:clamp(30px,3.6vw,44px);font-weight:650}
+.sh p{color:var(--soft);max-width:52ch}
+.flag{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fc{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px;align-content:start;text-decoration:none;transition:border-color .2s}
+.fc:hover{border-color:var(--ink)}
+.fc .tags{display:flex;gap:6px;flex-wrap:wrap}
+.fc h3{font-size:24px;font-weight:650}
+.fc .o{color:var(--soft)}
+.fc .more{font-weight:600;font-size:15px}
+.mini{display:grid;gap:8px;padding:14px;border-radius:10px;background:var(--bg)}
+.br{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
+.br .bar{height:14px;border-radius:4px;background:var(--line);overflow:hidden}
+.br .bar i{display:block;height:100%;background:var(--ink);border-radius:4px}
+.br .bar i.o{background:var(--or)}
+.br .v{text-align:right;font-weight:600;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:5px 9px;border-radius:6px;background:var(--panel);border:1px solid var(--line)}
+.mf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.mf span{position:relative;text-align:center;font-size:13px;font-weight:600;padding:9px 4px;border-radius:6px;background:var(--panel);border:1px solid var(--line)}.mf span.o{background:var(--or);border-color:var(--or);color:#111214}
+.ax{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:center}
+.rings{display:grid;grid-template-columns:auto auto auto;justify-content:start;align-items:center;gap:10px}
+.rg{display:grid;justify-items:center;gap:4px;font-size:13px;color:var(--soft)}
+.ring{--c:var(--soft);width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(closest-side,var(--bg) 72%,transparent 73%),conic-gradient(var(--c) calc(var(--v)*1%),var(--line) 0)}
+.ring.on{--c:var(--or)}
+.ring b{font-size:18px;color:var(--ink)}
+.arr{font-size:20px;color:var(--soft)}
+.rl{grid-column:1/-1;font-size:14px;margin:0}
+.iss{display:grid;gap:8px;border-left:1px solid var(--line);padding-left:14px}
+.dots{display:grid;grid-template-columns:repeat(7,16px);gap:6px}
+.dots i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.f{background:var(--or)}
+.h{background:linear-gradient(90deg,var(--or) 50%,var(--line) 50%)}
+.kd{width:10px;height:10px;border-radius:50%;display:inline-block;margin:0 4px 0 6px;vertical-align:middle}
+@media(max-width:480px){.ax{grid-template-columns:minmax(0,1fr)}.iss{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px}}
+.chip.on{background:var(--ortint);border-color:transparent;color:var(--or2);font-weight:600}
+@media(max-width:760px){.flag{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="sh"><h2>Case studies</h2><p>Four projects, each built to fix a specific problem.</p></div>
+  <div class="flag" id="flag"></div>
+  <p class="note" style="margin-top:14px"><b>Proof over claims.</b> Each card leads with the outcome and a picture of the change, then opens a full write-up for the reader who wants depth.</p>
+</div></section>
+
+<style>
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lc{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;text-decoration:none}
+.lc:hover{border-color:var(--ink)}
+.lc img{aspect-ratio:16/9;object-fit:cover;width:100%;border-bottom:1px solid var(--line)}
+.lc div{padding:14px 16px 16px;display:grid;gap:6px;align-content:start}
+.lc h3{font-size:18px;font-weight:650}
+.lc p{font-size:14px;color:var(--soft)}
+@media(max-width:980px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.lv{gap:10px}.lc div{padding:10px 12px 12px}.lc h3{font-size:16px}.lc p{display:none}}
+.more2{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:10px 28px;align-items:center}
+.more2 h3{font-size:17px;font-weight:650}
+.mi{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 14px;align-items:baseline;text-decoration:none;padding:6px 0}
+.mi:hover b{color:var(--or2)}
+.mi .k{font-size:28px;font-weight:650;color:var(--or2);white-space:nowrap;grid-row:span 2;line-height:1}
+.mi .k small{display:block;font-size:13px;font-weight:500;color:var(--soft);margin-top:4px}
+.mi b{font-size:16px;font-weight:600}
+.mi span{font-size:14px;color:var(--soft)}
+.mc{display:flex;justify-content:space-between;gap:16px;align-items:center;background:transparent;border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none}
+.mc:hover{border-color:var(--ink)}
+.mc h3{font-size:17px;font-weight:650}
+.mc p{font-size:14px;color:var(--soft)}
+.mc .k{font-size:26px;font-weight:650;white-space:nowrap;color:var(--or2)}
+@media(max-width:800px){.more2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.mc{flex-direction:column;align-items:flex-start}}
+</style>
+<section class="band" id="live" style="padding-top:0"><div class="wrap">
+  <div class="sh"><h2>Live builds</h2><p>Storyline builds you can open right now. Brands are fictional and content is adapted for this portfolio.</p></div>
+  <div class="lv" id="lv"></div>
+  <div class="more2" id="more2"></div>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.ab img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%;filter:grayscale(1) contrast(1.05);border-bottom:6px solid var(--or)}
+.ab h2{font-size:clamp(30px,3.6vw,44px);font-weight:650}
+.ab .txt{display:grid;gap:14px;font-size:17px;max-width:64ch}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.tl div{border-top:3px solid var(--ink);padding-top:10px;font-size:14px}
+.tl div:first-child{border-color:var(--or)}
+.tl b{display:block;font-size:16px}
+.tl span{color:var(--soft)}
+.cert{display:flex;flex-wrap:wrap;gap:8px}.cert .tag{white-space:normal}
+@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.ab img{max-width:260px}.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about" style="padding-top:0"><div class="wrap">
+  <div class="ab">
+    <img src="img/photo.webp" alt="Portrait of Aagam Jain" width="480" height="600" loading="lazy">
+    <div class="txt">
+      <h2>I design learning the way engineers build systems.</h2>
+      <p>I studied mechanical engineering at NSUT and moved into e-learning in 2021. I still like clear structure and outcomes I can measure, which is why I build reusable methods and workflows as often as I build courses.</p>
+      <p>Today I work with SMEs, auditors and regional teams across the UK, Latin America, China and Japan, on UK hours, from Delhi. The courses I've built end to end have reached more than 4,500 learners in 80+ countries, with an average effectiveness rating of 4.7 out of 5. In 2026 I delivered five new courses and four commercial deliverables. I also contributed to a premium course launched in late 2024.</p>
+      <div class="tl">
+        <div><b>E-learning Content Creator</b>Sedex, remote with London<br><span>June 2024 to now</span></div>
+        <div><b>Instructional Design Specialist</b>Eduwayz Learning and Development<br><span>Oct 2022 to June 2024</span></div>
+        <div><b>E-learning Developer</b>Eduwayz Learning and Development<br><span>May 2021 to Oct 2022</span></div>
+      </div>
+      <div class="cert"><span class="tag">Generative AI for Project Managers, IBM and SkillUp via Coursera, 2026</span><span class="tag">Instructional Design Foundations, University of Illinois via Coursera</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ct{background:var(--ink);color:var(--bg)}
+.ct h2{font-size:clamp(32px,4.4vw,52px);font-weight:650;max-width:18ch}
+.ct p{color:color-mix(in srgb,var(--bg) 70%,var(--ink));margin-top:14px;max-width:58ch;font-size:17px}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.cg a{display:grid;gap:4px;border:1px solid color-mix(in srgb,var(--bg) 25%,var(--ink));border-radius:12px;padding:16px 18px;text-decoration:none}
+.cg a:hover{border-color:var(--or)}
+.cg span{font-size:14px;opacity:.7}
+.cg b{font-size:17px;overflow-wrap:anywhere}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;font-size:14px;opacity:.7}
+@media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ct" id="contact"><div class="wrap">
+  <h2>Need an L&amp;D team that ships faster and proves it?</h2>
+  <p>I'm looking for a remote role as an AI learning experience designer, learning technologist or instructional design lead, with UK, European or US teams.</p>
+  <div class="cg">
+    <a href="mailto:aagamjain080@gmail.com"><span>Email</span><b>aagamjain080@gmail.com</b></a>
+    <a href="https://www.linkedin.com/in/aagam-jain-03264820b" target="_blank" rel="noopener"><span>LinkedIn</span><b>linkedin.com/in/aagam-jain-03264820b</b></a>
+    <a href="Aagam_Jain_Resume.pdf" target="_blank" rel="noopener"><span>CV</span><b>Open PDF</b></a>
+  </div>
+  <div class="foot"><span>Aagam Jain, Delhi, India. 2026.</span><span>Client work is anonymised. Brands in live builds are fictional.</span></div>
+</div></section>
+</div>
+
+<style>
+#case{display:none}
+body.detail #home{display:none}
+body.detail #case{display:block}
+.back{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;color:var(--soft)}
+.back:hover{color:var(--ink)}
+.ch{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:end;margin-top:10px}
+.ch h1{font-size:clamp(32px,4.4vw,52px);font-weight:650}
+.ch .o{font-size:19px;margin-top:14px}
+.ch .s{color:var(--soft);margin-top:12px;max-width:62ch}
+.facts{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 18px}
+.facts div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts div:last-child{border:0}
+.facts span{color:var(--soft)}
+.ms{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin-top:26px}
+.m{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:6px;align-content:start}
+.m .n{font-size:clamp(28px,3vw,38px);font-weight:650;letter-spacing:-.03em;line-height:1}
+.m .l{font-size:14px;color:var(--soft)}
+.fig2{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,26px);margin-top:16px}
+.fig2 h2{font-size:20px;font-weight:650;margin-bottom:4px}
+.fig2 .cap{color:var(--soft);font-size:14px;margin-bottom:16px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px;margin-top:30px}
+.blk h2{font-size:22px;font-weight:650;margin-bottom:10px}
+.blk p,.blk li{font-size:16px}
+.blk ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.blk p+p{margin-top:10px}
+.dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.dec div{border-top:3px solid var(--ink);padding-top:10px}
+.dec b{display:block;margin-bottom:4px}
+.dec p{color:var(--soft);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.shots figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.shots figcaption{padding:10px 14px;font-size:14px;color:var(--soft)}
+.nx{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
+.nx a{text-decoration:none;font-weight:600}
+.stk{display:grid;gap:10px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.sbar{display:grid;grid-template-columns:10em minmax(0,1fr) 5em;gap:12px;align-items:center;font-size:14px}
+.segs{display:flex;height:26px;border-radius:6px;overflow:hidden;background:var(--bg)}
+.segs i{display:block;height:100%;border-right:2px solid var(--panel);font-style:normal;font-size:12px;color:#fff;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.segs i.h{background:var(--ink);color:var(--bg)}.segs i.a{background:var(--or);color:#111214}.segs i.r{background:repeating-linear-gradient(135deg,var(--line) 0 4px,transparent 4px 8px)}
+.sbar .v{text-align:right;font-weight:650;white-space:nowrap}
+@media(max-width:820px){.segs i{font-size:0}}
+.flow{display:grid;grid-template-columns:repeat(var(--c,4),minmax(0,1fr));gap:10px}
+.flow div{border-radius:10px;padding:12px;background:var(--bg);font-size:14px;display:grid;gap:4px;align-content:start}
+.flow div.a{background:var(--ortint)}
+.flow b{font-size:15px}
+@media(max-width:820px){.ch,.cols,.dec,.shots{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.sbar{grid-template-columns:minmax(0,1fr) 4.5em}.sbar .k{grid-column:1/-1}.br{grid-template-columns:6em minmax(0,1fr) 4em}}
+</style>
+<article id="case" class="band"><div class="wrap" id="cw"></div></article>
+</main>
+
+<script>
+{
+const ST={u:'In use',a:'Actual',e:'Estimate',p:'Projected',v:'Provisional',f:'Forecast',l:'Live',pr:'Prototype',pi:'In pilot'};
+const stc=k=>k==='a'||k==='l'||k==='u'?'a':(k==='e'?'e':'p');
+const badge=k=>`<span class="st ${stc(k)}">${ST[k]}</span>`;
+
+const stations=[
+ {n:'Find the gap',me:'Choose the topic learners struggle with most',ai:'Helpdesk analysis in half a day, not several'},
+ {n:'Storyboard',me:'Set objectives and structure, agree them with experts',ai:'First drafts in a fixed team format'},
+ {n:'Build',me:'Interaction design, scenarios and every final fix',ai:'Video, safe screen replicas and course code, faster'},
+ {n:'Review',me:'Accessibility judgement and screen-reader checks',ai:'A keyboard-user review in 40 minutes'},
+ {n:'Measure',me:'Prove impact in business data, decide what\u2019s next',ai:'xAPI and support data turned into charts'}];
+document.getElementById('track').insertAdjacentHTML('beforeend',stations.map((s,i)=>`<div class="stn"><div class="node">${i+1}</div><h3>${s.n}</h3><div class="lane me">${s.me}</div><div class="lane ai">${s.ai}</div></div>`).join(''));
+
+const proof=[
+ {n:'40%',l:'fewer helpdesk queries on a topic, the quarter after launch',h:'helpdesk',b:[100,60]},
+ {n:'6 days',l:'to make an explainer video with my new workflow, down from an estimated 11 to 13',h:'explainer',b:[100,46]},
+ {n:'25% → 67%',l:'accessibility checks passed on a course, after two days of fixes',h:'lx-review',b:[25,67]}];
+document.getElementById('proof').innerHTML=proof.map(p=>`<a class="pf" href="#${p.h}"><span class="n">${p.n}</span><span class="pb"><i style="width:${p.b[0]}%"></i><i class="o" style="width:${p.b[1]}%"></i></span><span class="l">${p.l}</span></a>`).join('');
+
+
+const bars=rows=>`<div class="mini">${rows.map(r=>`<div class="br"><span>${r[0]}</span><span class="bar"><i class="${r[3]||''}" style="width:${r[1]}%"></i></span><span class="v">${r[2]}</span></div>`).join('')}</div>`;
+
+const C={
+helpdesk:{flag:1,title:'Training built from helpdesk data',tags:['Needs analysis','Microlearning','Evaluation'],
+ out:'Turned helpdesk emails into training that cut related queries by 40%.',
+ mini:bars([['Quarter before',100,'100'],['Quarter after',60,'60','o']]),miniCap:'Queries on the topic, indexed to 100',
+ sum:'The helpdesk already knew what members were struggling with. I turned that data into a needs analysis, built training aimed at the exact questions, tested it with the people who asked them, and measured the drop in support demand.',
+ facts:[['My role','Needs analysis, design, development, pilot and evaluation'],['Data','Helpdesk emails and queries'],['Format','Microlearning course'],['Timeline','About 3 months to launch, re-measured the next quarter']],
+ metrics:[['40%','fewer helpdesk queries on the topic, the quarter after launch','a'],['78%','completion rate','a']],
+ fig:{t:'Support queries in, support queries out',c:'Measured with the same helpdesk analysis that defined the problem. Indexed so the quarter before launch is 100.',h:()=>bars([['Quarter before',100,'100'],['Quarter after',60,'60','o']])},
+ flow:[['Diagnose','Exported every helpdesk email into one dataset; AI grouped questions by topic and frequency.',1],['Design and build','Turned the most-asked questions into short lessons members finish between tasks.'],['Validate','Ran user acceptance testing with members who had raised the queries, then applied their feedback.'],['Launch and prove','Opened it to all members, then re-ran the helpdesk analysis the next quarter.']],
+ cols:[['Why it worked',['<b>Evidence over assumptions.</b> The topic came from real support demand, not guesswork.','<b>Analysis at speed.</b> AI did the heavy sorting; I made every design decision.','<b>Impact beyond completion.</b> Success was fewer support queries, a business outcome.']],['What I would keep',['Measure with the same data that defined the problem.','Pilot with the people who asked, before opening to everyone.']]]},
+
+explainer:{flag:1,title:'Explainer videos in half the time',tags:['Video','Workflow design','Project management'],
+ out:'I redesigned how our explainer videos are made: 6 days instead of an estimated 11 to 13.',
+ mini:bars([['By hand',100,'11–13 d'],['New workflow',46,'6 d','o'],['Next video',31,'~4 d','o']]),miniCap:'Production days per explainer: estimate, actual, projected',
+ sum:'Explainer videos were slow to make, so few topics got one. I rebuilt the process around five steps, automated the slow parts, and kept every design decision and expert review in human hands. The videos are public, so I designed safe screen replicas: nothing confidential or soon out of date appears on screen.',
+ facts:[['My role','Workflow design, production and project planning'],['Tools','Claude, Magnific, PowerPoint'],['Format','Short explainer videos and localised versions'],['Cost','No new spend, using existing licences']],
+ metrics:[['6 days','first explainer made with the new workflow, against 11 to 13 by hand','a'],['45–54%','less production time on that first video','a'],['~4 days','per video once the method is known','p']],
+ fig:{t:'Where the days went',c:'Production stages only, in days. The by-hand figures are my estimates from past projects.',h:()=>{
+   const S=(lab,segs,tot)=>`<div class="sbar"><span class="k">${lab}</span><span class="segs">${segs.map(s=>`<i class="${s[1]}" style="width:${s[0]/13*100}%" title="${s[2]}">${s[0]>=1?s[2]:''}</i>`).join('')}</span><span class="v">${tot}</span></div>`;
+   return `<div class="stk">${S('By hand, Vyond',[[2,'h','Needs'],[2,'h','Storyboard'],[1,'h','Update'],[2,'h','Replicas'],[4,'h','Build'],[2,'r','']],'11–13 d')}${S('New workflow, first',[[.5,'a','Needs'],[2,'h','Storyboard'],[1,'h','Update'],[1,'a','Replicas'],[1.5,'a','Build']],'6 d')}${S('New workflow, next',[[.5,'a',''],[2,'h','Storyboard'],[1.5,'a','Update + build']],'~4 d')}</div><div class="legend" style="margin-top:14px"><span><i style="background:var(--or)"></i>Automated</span><span><i style="background:var(--ink)"></i>Hands-on</span><span><i style="background:repeating-linear-gradient(135deg,var(--line) 0 4px,transparent 4px 8px)"></i>Range in estimate</span></div>`}},
+ flow:[['Kickoff','Topic chosen from member queries, analysed in half a day.',1],['Storyboard','I structure and write; AI drafts; experts review.',1],['Safe replicas','Mock-ups of screens and documents, never live data.',1],['Design and animate','I direct the build, experts sign off.',1]],
+ cols:[['How the numbers stand',['<b>Actual:</b> 6 production days on the first video made the new way.','<b>Estimate:</b> 11 to 13 days fully by hand.','<b>Projected:</b> about 4 days per video, about 5 of my time including expert liaison and launch.']],['Why it works',['<b>Topics chosen by demand.</b> Each video answers what members ask most, so it lands where support time goes.','<b>Safe replicas, not screenshots.</b> Public videos never show live data or screens that will soon change.','<b>Experts sign off twice.</b> Once on the storyboard, once on the finished video.','<b>Built to be reused.</b> The method is documented so a colleague can run it.']]]},
+
+'lx-review':{flag:1,title:'Accessibility reviews that catch what QA missed',tags:['Accessibility','WCAG 2.2 AA','Quality'],
+ out:'I designed a review that tests courses the way keyboard and screen-reader users take them. On its first course it found 13 issues our QA had missed.',
+ mini:`<div class="mini ax"><div class="rings"><div class="rg"><span class="ring" style="--v:25"><b>25%</b></span><span>Before</span></div><span class="arr">→</span><div class="rg"><span class="ring on" style="--v:67"><b>67%</b></span><span>Two days later</span></div><p class="rl">Accessibility checks passed</p></div><div class="iss"><div class="dots">${'<i class="f"></i>'.repeat(9)}${'<i class="h"></i>'.repeat(4)}</div><p class="rl"><b>13</b> issues QA had missed<br><i class="kd f"></i>9 fixed <i class="kd h"></i>4 partly fixed</p></div></div>`,miniCap:'One 27-slide course, measured against WCAG 2.2 AA',
+ sum:'Our courses passed every check we had, yet nobody had used them the way a keyboard or screen-reader user would. I wrote the method, a 27-check weighted rubric and the reporting standard, then set up an AI reviewer to run it in a real browser, so every review reports evidence, not opinion.',
+ facts:[['My role','Method design, rubric, reviewer setup and every fix'],['Course','27-slide compliance microlearning, anonymised'],['Built in','Articulate Storyline 360'],['Reference','WCAG 2.2 A and AA, never claimed as certification']],
+ metrics:[['25% → 67%','accessibility checks passed, after two days of fixes','v'],['62.5 → 90','learner experience score out of 100, a D grade raised to an A','v'],['13','issues our existing checks missed: 9 fixed, 4 partly fixed, and 2 new defects caught on retest','a'],['40 min','first full review to scored report; 15 per retest','a']],
+ fig:{t:'Score across review rounds',c:'Provisional until the final fixes are re-tested on a fresh build. Coverage was 85% overall, above the rubric’s 80% threshold.',h:()=>bars([['Grade, first',62.5,'62.5'],['Grade, after',90,'90.0','o'],['Access., first',25,'25%'],['Access., after',67,'67%','o']])},
+ flow:[['Capability check','Establish what the reviewer can and can’t observe before judging anything.',1],['Mouse journey','Take the course as a learner, including wrong answers.',1],['Keyboard journey','Repeat essential tasks with real key presses, logging every focus stop.',1],['Technical checks','Control names, contrast, captions and target sizes, sampled per layout.',1]],
+ cols:[['What I learned',['Most defects lived in templates and masters, so one fix cleared a problem on every slide.','Published package data is strong evidence: captions, colours and control names read straight from the files.','Sampling must cover every section; I missed a broken menu on slides 9 to 24 at first.','Binary scoring swings hard, so the rubric needs a minimum number of checks per category.']],['What stays human',['Screen-reader listening (NVDA), audio quality and LMS completion.','Deciding which recommendations fit our context.','Every fix, made by me in Storyline.','Next: confirm the A on a fresh build, rubric v0.2, then roll out across the series.']]]},
+
+'course-player':{flag:1,title:'A course player and methods my team can reuse',tags:['Product design','xAPI','SCORM'],
+ out:'I designed a responsive, accessible course player and turned my working methods into kits a colleague can pick up.',
+ mini:`<div class="mini"><div class="mf"><span>Script</span><span class="o">Build</span><span class="o">Voice</span><span>xAPI</span></div><div class="chips"><span class="chip on">Course player: prototype</span><span class="chip">Storyboard generator: in use</span><span class="chip">Reply templates: in use</span></div></div>`,miniCap:'From approved script to tracked course, accessible by design',
+ sum:'Know-how that sits with one person doesn\u2019t scale. I package each method with its context, rules and human review built in, so a colleague can run it. The newest is a branded, Storyline-style course player that is quicker to build and accessible by design.',
+ facts:[['My role','Product owner, designer and builder'],['Status','Working prototype, tested on SCORM Cloud'],['Built with','Claude'],['Tracking','xAPI statements to the LMS or SCORM Cloud'],['Voice','Narration generated with Magnific from the script']],
+ metrics:[['Course player','tested end to end on SCORM Cloud','pr'],['Storyboard generator','running a microlearning series','u'],['Reply templates','searchable helpdesk replies built from real emails','u']],
+ fig:{t:'How the course player works',c:'Built to WCAG 2.2 AA from the start, responsive from desktop to phone, tracked from day one.',h:()=>`<div class="flow" style="--c:4"><div><b>Script</b>Storyboard approved by experts</div><div class="a"><b>Build</b>Screens, interactions and branding, generated and edited fast</div><div class="a"><b>Voiceover</b>Narration generated from the script</div><div><b>Publish</b>xAPI to the LMS or SCORM Cloud</div></div>`},
+ flow:null,
+ cols:[['Storyboard generator',['A microlearning series needed many courses that look identical; writing each storyboard from scratch was slow and drifted.','I designed a storyboard generator with a fixed format; a new topic now needs only its content, questions and images.','AI groups recurring learner questions, so the most-asked topics set the build order.']],['Still to build',['Per-screen feedback that reviewers can leave without extra accounts.','An editor for quick text, image and audio changes.','A side-by-side test on one real course against our current Storyline build.']]]},
+
+pathway:{title:'Audit readiness pathway',tags:['Storyline 360','xAPI','Vyond'],k:'55',kl:'countries',
+ out:'One pathway for three audiences: auditor training reached nearly 1,200 learners in 55 countries, rated 4.8 / 5.',
+ sum:'An organisation adapted its social audit methodology for service providers such as road transport and client sites. Members needed to prepare for audits, and auditors needed to run them the new way.',
+ facts:[['My role','Owned the programme from discovery to launch'],['Context','Global membership organisation in responsible supply chains'],['Tracks','Basic (free), Premium (six modules), Auditor'],['Year','2026']],
+ metrics:[['~1,200','learners in auditor training, across 55 countries','a'],['80%','completion in auditor training','a'],['4.8 / 5','rating from learner surveys','a'],['35%','existing content reused','a']],
+ cols:[['Build',['Set objectives with experts and auditors, storyboarded visually, then built in Storyline with Vyond scenarios.','Built replica platform screens and redesigned the player navigation.']],['Measure',['An end-slide call to action tracked with xAPI to see how many free learners move on to Premium.','Internal courses, so no public link.']]]},
+
+localisation:{title:'Courses in three languages on a small budget',tags:['Localisation','XLIFF','Glossary'],k:'3',kl:'languages',
+ out:'Six SCORM packages in one release, with a shared glossary and regional sign-off on every term.',
+ sum:'Suppliers in Latin America, China and Japan needed core questionnaire and audit training in their own language. I designed a translation workflow with a shared glossary and regional sign-off, using AI for the first pass.',
+ facts:[['My role','Localisation lead for e-learning'],['Years','2024 to 2026'],['Output','6 SCORM packages in one release, then audit courses'],['Platform','Cornerstone']],
+ metrics:[['3','languages live: Spanish, Chinese, Japanese','l'],['6','SCORM packages shipped in one release','a']],
+ fig:{t:'Human in the loop at every step',c:'AI drafts, people approve terms.',h:()=>`<div class="flow" style="--c:4"><div><b>Export</b>XLIFF out of Storyline</div><div class="a"><b>AI pass</b>First translation</div><div class="a"><b>Glossary check</b>Terminology drift caught</div><div><b>Regional sign-off</b>Reviewers approve open terms</div></div>`},
+ cols:[['Why it worked',['A shared glossary turned AI output from “probably right” into checkable.','Regional reviewers only see the terms that need a decision.']],['Shipped',['Core questionnaire course in Spanish and Chinese.','Audit courses in Spanish, Chinese and Japanese.']]]},
+
+planner:{live:'https://aagam995.github.io/market-shaping-planning-tool/',img:['msp-1','msp-html-2'],title:'Launch readiness planner',tags:['Performance support','Storyline 360','JavaScript'],
+ out:'Turns a brand team’s yes or no answers into a launch plan leadership can sign off.',
+ sum:'A guided planning tool, not a course. Brand teams answer questions across five pillars and leave with a launch plan they can print and present to leadership.',
+ facts:[['Format','Interactive planning tool, 8 screens'],['Audience','Oncology brand teams preparing a launch'],['Built with','Storyline 360, custom JavaScript, print to PDF'],['Sector','BioPharma']],
+ cols:[['The problem',['Before a new indication launches, a brand team has to work out what the market needs first: evidence, payer planning, diagnostics, patient pathway or education. That thinking lived in workshops and slides, and every team did it differently.']],['What I built',['A team profile, then sub-questions under five pillar tabs. Every yes adds an objective and activity to a generated plan, laid out for print and saved as a PDF.']]],
+ dec:[['If unsure, choose yes','Keeps a live session moving; teams trim later.'],['Soft validation','Flags gaps but never loses a half-finished session.'],['Pillars as tabs with status','A group can split the work and see what is open.'],['Logic in JavaScript','About 260 KB of custom code assembles the plan.']],
+ caps:['Two ways in: newcomers get the process, returning teams launch the tool.','The generated plan, ready to print for the leadership review.'],fict:'Nuvora is a fictional company.'},
+'data-primer':{live:'https://aagam995.github.io/data-landscape-overview-module/',img:['data-2','data-3'],title:'Commercial data primer',tags:['Course','Storyline 360','Interactive map'],
+ out:'Makes a tangled data ecosystem navigable by starting from the business questions.',
+ sum:'A short overview that starts from the questions a vaccines business needs answered, then shows where in the market the data to answer them is created.',
+ facts:[['Format','12-slide module, about 6 minutes'],['Audience','Commercial and analytics teams new to a vaccines unit'],['Built with','Storyline 360, isometric illustration'],['Sector','BioPharma']],
+ cols:[['The problem',['New team members hit a wall of data source names before they understand the market those sources describe.']],['What I built',['Six question areas, then an interactive ecosystem map with hotspots showing what data is captured at each point.']]],
+ dec:[['Questions before data','Each source arrives with a purpose, so it sticks.'],['One map, two routes','A toggle reuses one visual for direct and indirect flow.'],['One illustration style','Isometric art ties stakeholders and data together.'],['Takeaways mirror objectives','Three closing points answer three opening objectives.']],
+ caps:['Start from the business questions.','One ecosystem map with a direct and indirect toggle.'],fict:'Corvana and Vaxpath are fictional brands.'},
+marketing:{live:'https://aagam995.github.io/novexa-omni-channel-marketing/',img:['novexa-1','novexa-3'],title:'Connected marketing course',tags:['Course','Storyline 360','Knowledge checks'],
+ out:'Moves marketers from one-off campaigns to coordinated, data-led engagement.',
+ sum:'A narrated course that gives home office marketers one shared way to think about data, content and channels, built around four pillars.',
+ facts:[['Format','20 slides, 4 pillars, narrated with transcript'],['Audience','Home office brand marketers'],['Built with','Storyline 360'],['Sector','BioPharma']],
+ cols:[['The problem',['Marketers needed a common way of thinking about data, content and channel orchestration, not another tool demo.']],['What I built',['Four pillars ending in knowledge checks, closing with a skills self-rating.']]],
+ dec:[['Test on the model','Learners answer by selecting a phase on the framework itself.'],['Side by side concepts','Personalisation and optimisation taught together to fix a common mix-up.'],['From and to','A reveal turns strategy into a personal shift.'],['Finish with reflection','A self-rating starts a development conversation.']],
+ caps:['A narrated four-pillar course.','Knowledge checks are answered on the framework diagram.'],fict:'Novexa Health is a fictional company.'},
+onboarding:{live:'https://aagam995.github.io/eiaq-module-01-introduction-to-eiaq/',img:['eiaq-audiences','eiaq-2'],cover:'eiaq-cover',title:'Supplier questionnaire onboarding',tags:['Course','Storyline 360','Platform onboarding'],
+ out:'Introduces a new questionnaire by anchoring it in the one learners already know.',
+ sum:'An onboarding module explaining why a new environmental questionnaire exists, who it is for, and how it differs from the core questionnaire members already use.',
+ facts:[['Format','10 slides, about 17 minutes, with video'],['Audience','Suppliers and buyers on a supply chain platform'],['Built with','Storyline 360, video, replica screens'],['Sector','ESG and supply chain']],
+ cols:[['The problem',['Environmental data was rising up members’ agenda as regulation tightened, and suppliers needed to understand the new questionnaire before filling it in.']],['What I built',['Research findings, separate buyer and supplier panels, a comparison with the core questionnaire, and a built-in user guide.']]],
+ dec:[['Replica screens','The platform feels familiar when learners log in.'],['Two audiences, two panels','Buyers and suppliers each open the panel that speaks to them.'],['Anchor in the known','A side-by-side explains the new in terms of the familiar.'],['Guide first','Navigation help appears before any content.']],
+ caps:['One module, two audiences: buyers review supplier data, suppliers report it.','A built-in user guide before learning starts.'],fict:'Arbor is a fictional brand.'}
+};
+const order=['helpdesk','explainer','lx-review','course-player','pathway','localisation','planner','data-primer','marketing','onboarding'];
+
+document.getElementById('flag').innerHTML=order.filter(k=>C[k].flag).map(k=>{const c=C[k];return `<a class="fc" href="#${k}"><div class="tags">${c.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div><h3>${c.title}</h3><p class="o">${c.out}</p>${c.mini}<p class="s" style="font-size:13px;color:var(--soft);margin-top:-6px">${c.miniCap}</p><span class="more">Read the case study →</span></a>`}).join('');
+document.getElementById('lv').innerHTML=order.filter(k=>C[k].live).map(k=>{const c=C[k];return `<a class="lc" href="#${k}"><img src="img/${c.cover||c.img[0]}.webp" alt="${c.title} cover" loading="lazy" width="1280" height="720"><div><span class="st a" style="justify-self:start">Live</span><h3>${c.title}</h3><p>${c.out}</p></div></a>`}).join('');
+document.getElementById('more2').innerHTML='<h3>Also delivered</h3>'+[['pathway','55<small>countries</small>','Audit readiness pathway','~1,200 learners in auditor training, rated 4.8 / 5'],['localisation','3<small>languages</small>','Courses in three languages','Spanish, Chinese and Japanese, on a small budget']].map(r=>`<a class="mi" href="#${r[0]}"><span class="k">${r[1]}</span><b>${r[2]} →</b><span>${r[3]}</span></a>`).join('');
+
+const cw=document.getElementById('cw');
+const render=k=>{const c=C[k];const i=order.indexOf(k);const nk=order[(i+1)%order.length];
+ const list=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ cw.innerHTML=`<a class="back" href="#work">← All work</a>
+ <div class="ch"><div><div class="tags" style="display:flex;gap:6px;flex-wrap:wrap">${c.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div><h1 tabindex="-1" style="margin-top:14px">${c.title}</h1><p class="o">${c.out}</p><p class="s">${c.sum}</p>${c.live?`<div class="ctas"><a class="btn pri" href="${c.live}" target="_blank" rel="noopener">Open the live build ↗</a></div>`:''}</div>
+ <div class="facts">${c.facts.map(f=>`<div><span>${f[0]}</span><b style="font-weight:500">${f[1]}</b></div>`).join('')}</div></div>
+ ${c.metrics?`<div class="ms">${c.metrics.map(m=>`<div class="m"><span class="n"${m[0].length>10?' style="font-size:22px;letter-spacing:-.01em"':''}>${m[0]}</span><span class="l">${m[1]}</span>${['u','pr','p','v'].includes(m[2])?`<span>${badge(m[2])}</span>`:''}</div>`).join('')}</div>`:''}
+ ${c.fig?`<div class="fig2"><h2>${c.fig.t}</h2><p class="cap">${c.fig.c}</p>${c.fig.h()}</div>`:''}
+ ${c.flow?`<div class="fig2"><h2>How it runs</h2><p class="cap">Orange steps are sped up with AI; every step ends with my decision or an expert's sign-off.</p><div class="flow" style="--c:${c.flow.length}">${c.flow.map(f=>`<div class="${f[2]?'a':''}"><b>${f[0]}</b>${f[1]}</div>`).join('')}</div></div>`:''}
+ <div class="cols">${c.cols.map(b=>`<div class="blk"><h2>${b[0]}</h2>${b[1].length>1?list(b[1]):`<p>${b[1][0]}</p>`}</div>`).join('')}</div>
+ ${c.dec?`<div class="dec">${c.dec.map(d=>`<div><b>${d[0]}</b><p>${d[1]}</p></div>`).join('')}</div>`:''}
+ ${c.img?`<div class="shots">${c.img.map((im,j)=>`<figure><img src="img/${im}.webp" alt="${c.caps[j]}" loading="lazy" width="1280" height="720"><figcaption>${c.caps[j]}</figcaption></figure>`).join('')}</div><p class="s" style="color:var(--soft);font-size:14px;margin-top:10px">${c.fict} Content adapted for this portfolio.</p>`:''}
+ ${!c.img&&!c.live?`<p style="color:var(--soft);font-size:14px;margin-top:24px">In-house work for a global membership organisation. Names and people are anonymised.</p>`:''}
+ <div class="nx"><a href="#work">← All work</a><a href="#${nk}">Next: ${C[nk].title} →</a></div>`;};
+
+const focusTo=el=>{if(!el)return;if(!el.matches('a,button'))el.tabIndex=-1;el.focus({preventScroll:true});};
+const route=e=>{const h=decodeURIComponent(location.hash.slice(1));
+ if(C[h]){render(h);document.body.classList.add('detail');window.scrollTo(0,0);document.title=C[h].title+' · Aagam Jain';if(e)focusTo(cw.querySelector('h1'));}
+ else{const was=document.body.classList.contains('detail');document.body.classList.remove('detail');document.title='Aagam Jain | AI learning experience designer';const el=h&&document.getElementById(h);if(el){el.scrollIntoView();if(e&&was)focusTo(el);}else if(was)window.scrollTo(0,0);}};
+window.addEventListener('hashchange',route);route();
+document.getElementById('skip').addEventListener('click',e=>{e.preventDefault();const m=document.getElementById('main');m.focus({preventScroll:true});m.scrollIntoView();});
+
+const tog=document.getElementById('tog');
+const setN=on=>{document.body.classList.toggle('notes',on);tog.setAttribute('aria-pressed',on);try{localStorage.setItem('aj-notes',on?'1':'0')}catch(e){}};
+let saved=false;try{saved=localStorage.getItem('aj-notes')==='1'}catch(e){}
+setN(saved);tog.addEventListener('click',()=>setN(!document.body.classList.contains('notes')));
+}
+</script>
+</body>
+</html>
