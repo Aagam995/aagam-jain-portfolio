@@ -208,17 +208,17 @@ body.detail .tog{display:none}
 </div></section>
 
 <style>
-.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .lc{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;text-decoration:none}
 .lc:hover{border-color:var(--ink)}
 .lc img{aspect-ratio:16/9;object-fit:cover;width:100%;border-bottom:1px solid var(--line)}
 .lc div{padding:14px 16px 16px;display:grid;gap:6px;align-content:start}
 .lc h3{font-size:18px;font-weight:650}
 .lc p{font-size:14px;color:var(--soft)}
-@media(max-width:980px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}.lc:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:480px){.lv{gap:10px}.lc div{padding:10px 12px 12px}.lc h3{font-size:16px}.lc p{display:none}}
-.more2{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:10px 28px;align-items:center}
-.more2 h3{font-size:17px;font-weight:650}
+.more2{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 28px;align-items:start}
+.more2 h3{grid-column:1/-1;font-size:17px;font-weight:650}
 .mi{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:4px 14px;align-items:baseline;text-decoration:none;padding:6px 0}
 .mi:hover b{color:var(--or2)}
 .mi .k{font-size:28px;font-weight:650;color:var(--or2);white-space:nowrap;grid-row:span 2;line-height:1}
@@ -230,7 +230,7 @@ body.detail .tog{display:none}
 .mc h3{font-size:17px;font-weight:650}
 .mc p{font-size:14px;color:var(--soft)}
 .mc .k{font-size:26px;font-weight:650;white-space:nowrap;color:var(--or2)}
-@media(max-width:800px){.more2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.more2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.mc{flex-direction:column;align-items:flex-start}}
 </style>
 <section class="band" id="live" style="padding-top:0"><div class="wrap">
@@ -448,7 +448,7 @@ marketing:{live:'https://aagam995.github.io/novexa-omni-channel-marketing/',img:
  cols:[['The problem',['Marketers needed a common way of thinking about data, content and channel orchestration, not another tool demo.']],['What I built',['Four pillars ending in knowledge checks, closing with a skills self-rating.']]],
  dec:[['Test on the model','Learners answer by selecting a phase on the framework itself.'],['Side by side concepts','Personalisation and optimisation taught together to fix a common mix-up.'],['From and to','A reveal turns strategy into a personal shift.'],['Finish with reflection','A self-rating starts a development conversation.']],
  caps:['A narrated four-pillar course.','Knowledge checks are answered on the framework diagram.'],fict:'Novexa Health is a fictional company.'},
-onboarding:{live:'https://aagam995.github.io/eiaq-module-01-introduction-to-eiaq/',img:['eiaq-audiences','eiaq-2'],cover:'eiaq-cover',title:'Supplier questionnaire onboarding',tags:['Course','Storyline 360','Platform onboarding'],
+onboarding:{img:['eiaq-audiences','eiaq-2'],title:'Supplier questionnaire onboarding',tags:['Course','Storyline 360','Platform onboarding'],
  out:'Introduces a new questionnaire by anchoring it in the one learners already know.',
  sum:'An onboarding module explaining why a new environmental questionnaire exists, who it is for, and how it differs from the core questionnaire members already use.',
  facts:[['Format','10 slides, about 17 minutes, with video'],['Audience','Suppliers and buyers on a supply chain platform'],['Built with','Storyline 360, video, replica screens'],['Sector','ESG and supply chain']],
@@ -460,7 +460,7 @@ const order=['helpdesk','explainer','lx-review','course-player','pathway','local
 
 document.getElementById('flag').innerHTML=order.filter(k=>C[k].flag).map(k=>{const c=C[k];return `<a class="fc" href="#${k}"><div class="tags">${c.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div><h3>${c.title}</h3><p class="o">${c.out}</p>${c.mini}<p class="s" style="font-size:13px;color:var(--soft);margin-top:-6px">${c.miniCap}</p><span class="more">Read the case study →</span></a>`}).join('');
 document.getElementById('lv').innerHTML=order.filter(k=>C[k].live).map(k=>{const c=C[k];return `<a class="lc" href="#${k}"><img src="img/${c.cover||c.img[0]}.webp" alt="${c.title} cover" loading="lazy" width="1280" height="720"><div><span class="st a" style="justify-self:start">Live</span><h3>${c.title}</h3><p>${c.out}</p></div></a>`}).join('');
-document.getElementById('more2').innerHTML='<h3>Also delivered</h3>'+[['pathway','55<small>countries</small>','Audit readiness pathway','~1,200 learners in auditor training, rated 4.8 / 5'],['localisation','3<small>languages</small>','Courses in three languages','Spanish, Chinese and Japanese, on a small budget']].map(r=>`<a class="mi" href="#${r[0]}"><span class="k">${r[1]}</span><b>${r[2]} →</b><span>${r[3]}</span></a>`).join('');
+document.getElementById('more2').innerHTML='<h3>Also delivered</h3>'+[['pathway','55<small>countries</small>','Audit readiness pathway','~1,200 learners in auditor training, rated 4.8 / 5'],['localisation','3<small>languages</small>','Courses in three languages','Spanish, Chinese and Japanese, on a small budget'],['onboarding','10<small>slides</small>','Supplier questionnaire onboarding','A new questionnaire, explained through the one learners know']].map(r=>`<a class="mi" href="#${r[0]}"><span class="k">${r[1]}</span><b>${r[2]} →</b><span>${r[3]}</span></a>`).join('');
 
 const cw=document.getElementById('cw');
 const render=k=>{const c=C[k];const i=order.indexOf(k);const nk=order[(i+1)%order.length];
