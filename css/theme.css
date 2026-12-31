@@ -1,0 +1,17 @@
+/* Colour scheme: rose and blue, dark only. Loaded last; every colour that differs from the original is here. */
+:root{color-scheme:dark!important;--bg:#140d10;--or:#f26a8b;--or2:#ff9db3;--ortint:#3b1a25;--panel:#251a1e;--well:#1c1317;
+ --d1:#ea5478;--d2:#3f8fd6; /* chart pair, checked for colour-blind separation */
+ --ink:#f5eef0}
+@media not (prefers-contrast:more){:root{--soft:#c3b1b7;--line:#483840;--glass:rgb(44 31 36/.64);--glass2:rgb(34 23 27/.88)}}
+.mesh i:nth-child(1){background:radial-gradient(closest-side,rgb(168 34 78/.42),transparent)}
+.mesh i:nth-child(2){background:radial-gradient(closest-side,rgb(34 66 112/.52),transparent)}
+.mesh i:nth-child(3){background:radial-gradient(closest-side,rgb(108 28 56/.46),transparent)}
+.lit::after{background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgb(255 170 195/.12),transparent 70%)}
+.orb{--o:#6e5c62}.orb.hot,.stn.on .node{--o:#bf2f55}
+html:not(.rt) .pill{background:rgb(34 23 27/.76)}
+.sw[aria-checked=true] i{background:#cf3a63}
+.teaser{background:linear-gradient(120deg,var(--glass2) 40%,rgb(124 26 60/.62))}
+.ct{background:#0e080a;--or2:#ff9db3}.ct p,.cg span,.foot{color:#c3b1b7}
+.opt input,.pickl input{accent-color:#f26a8b}
+.mark{border-color:#bf2f55}.gz polyline{stroke:#bf2f55}
+.colm.l .node::after{background:radial-gradient(circle at 34% 28%,#fff 0 12%,#bf2f55 50%,#6f1230)}
