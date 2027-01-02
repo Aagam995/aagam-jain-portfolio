@@ -3,7 +3,6 @@
 @font-face{font-family:Geist;src:url(../fonts/geist-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
 @font-face{font-family:Geist;src:url(../fonts/geist-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @property --v{syntax:"<number>";inherits:true;initial-value:0}
-@view-transition{navigation:auto}
 
 :root{color-scheme:light dark;
  --bg:light-dark(#e6e8eb,#121316);--ink:light-dark(#111214,#eef0f2);--soft:light-dark(#474c54,#b4b9c0);--line:light-dark(#c3c8ce,#3a3e44);
@@ -32,13 +31,12 @@ button,input,select{font:inherit;color:inherit}
 .skip{position:absolute;left:-9999px;z-index:60;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:999px}
 .skip:focus{left:12px;top:12px}
 
-/* Animated mesh gradient. Plain radial gradients moved by transform, so no blur filter is repainted */
+/* Still background: three soft radial gradients */
 .mesh{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg);pointer-events:none}
-.mesh i{position:absolute;width:95vmax;height:95vmax;border-radius:50%;animation:drift 38s ease-in-out infinite alternate}
+.mesh i{position:absolute;width:95vmax;height:95vmax;border-radius:50%}
 .mesh i:nth-child(1){left:42%;top:-48vmax;background:radial-gradient(closest-side,light-dark(rgb(255 150 95/.62),rgb(190 62 8/.42)),transparent)}
-.mesh i:nth-child(2){left:-38vmax;top:12%;background:radial-gradient(closest-side,light-dark(rgb(142 172 205/.62),rgb(38 70 104/.6)),transparent);animation-duration:46s;animation-delay:-14s}
-.mesh i:nth-child(3){left:38%;top:48%;background:radial-gradient(closest-side,light-dark(rgb(255 214 186/.85),rgb(92 44 22/.45)),transparent);animation-duration:52s;animation-delay:-30s}
-@keyframes drift{to{transform:translate3d(-9vmax,8vmax,0) scale(1.14)}}
+.mesh i:nth-child(2){left:-38vmax;top:12%;background:radial-gradient(closest-side,light-dark(rgb(142 172 205/.62),rgb(38 70 104/.6)),transparent)}
+.mesh i:nth-child(3){left:38%;top:48%;background:radial-gradient(closest-side,light-dark(rgb(255 214 186/.85),rgb(92 44 22/.45)),transparent)}
 html.rt .mesh i{display:none}
 
 /* Glass. Panels resting on the mesh need no backdrop blur (the mesh is already smooth); only .float does */
@@ -89,10 +87,12 @@ html.rt .pill{background:var(--panel)}
 .nav a:hover,.nav a[aria-current]{color:var(--ink)}
 .nav .thumb{position:absolute;z-index:-1;left:0;top:3px;bottom:3px;width:0;border-radius:999px;background:var(--glass2);box-shadow:inset 0 0 0 1px var(--rim);transition:transform .6s var(--spring),width .3s var(--ease),opacity .2s}
 .pill .btn{min-height:44px;padding:0 16px;font-size:14px;flex:none}
+#mb{display:none}
 @media(max-width:760px){
  .top{padding:0 10px}.pill{width:100%}.logo{padding:0 6px 0 14px}
- .nav{flex:1;overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);padding-right:26px}
- .nav::-webkit-scrollbar{display:none}.nav a{padding:0 11px}}
+ #mb{display:inline-flex;margin-left:auto}
+ .nav{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);padding:8px;border-radius:20px;border:1px solid var(--rim);background:var(--panel);box-shadow:var(--shadow)}
+ .top.open .nav{display:grid}.nav a{justify-content:start;min-height:48px;font-size:17px;color:var(--ink)}.nav .thumb{display:none}}
 
 /* Display menu */
 .menu{position:fixed;z-index:21;top:74px;right:max(5vw,16px);width:min(330px,calc(100vw - 32px));padding:8px;background:var(--glass2)}

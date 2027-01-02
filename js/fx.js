@@ -101,7 +101,7 @@ const SET=[['rm','Reduce motion','Stops drifting, tilting and transitions'],['rt
 const setD=(k,on,save)=>{(k==='notes'?document.body:root).classList.toggle(k,on);if(save)store.set('aj-'+k,on?'1':'0');$(`.sw[data-k=${k}]`)?.setAttribute('aria-checked',on);document.dispatchEvent(new Event('fx:display'))};
 const menu=(btn,keys)=>{const m=document.createElement('div');m.className='menu glass float';m.id='display';m.hidden=true;m.setAttribute('role','group');m.setAttribute('aria-label','Display settings');
  m.innerHTML=SET.filter(s=>keys.includes(s[0])).map(s=>`<button class="sw" type="button" role="switch" data-k="${s[0]}" aria-checked="${(s[0]==='notes'?document.body:root).classList.contains(s[0])}"><b>${s[1]}</b><small>${s[2]}</small><i></i></button>`).join('');
- btn.closest('header').after(m);const show=on=>{m.hidden=!on;btn.setAttribute('aria-expanded',on)};show(false);
+ (btn.closest('header')||btn).after(m);const show=on=>{m.hidden=!on;btn.setAttribute('aria-expanded',on)};show(false);
  btn.onclick=()=>show(m.hidden);m.onclick=e=>{const s=e.target.closest('.sw');if(s)setD(s.dataset.k,s.getAttribute('aria-checked')!=='true',true)};
  document.addEventListener('pointerdown',e=>{if(!m.hidden&&!m.contains(e.target)&&!btn.contains(e.target))show(false)});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){show(false);btn.focus()}});
