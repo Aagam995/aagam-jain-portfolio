@@ -8,13 +8,15 @@ $('#proof').innerHTML=proof.map(p=>`<a class="pf glass lit tilt rv" href="#${p.h
 /* ---- pipeline: lane filter, station select, guided walk ---- */
 const track=$('#track'),cap=$('#pcap'),walk=$('#walk');
 $('#lanes').innerHTML=FX.seg('lane','Show',[['all','Both'],['me','What I own'],['ai','What I’ve automated']],'all');
-track.insertAdjacentHTML('beforeend',stations.map((s,i)=>`<div class="stn"><button type="button" data-i="${i}"><span class="node orb">${i+1}</span><h3>${s.n}</h3></button><div class="lane me"><small>I own</small>${s.me}</div><div class="lane ai"><small>Automated</small>${s.ai}</div></div>`).join(''));
+const hue=['#ff6f95','#e07ad0','#b487f5','#8794ff','#5aa9ff','#45b8ff'];
+track.innerHTML=stations.map((s,i)=>`<div class="stn" style="--h:${hue[i]}"><button type="button" data-i="${i}" aria-pressed="false"><svg viewBox="0 0 200 100" aria-hidden="true"><defs><linearGradient id="lg${i}" gradientUnits="userSpaceOnUse" x1="0" x2="200" y1="0" y2="0"><stop stop-color="${hue[i]}"/><stop offset="1" stop-color="${hue[i+1]}"/></linearGradient></defs><path class="ln" pathLength="1" stroke="url(#lg${i})" d="${scenes[i][0]}"/><g class="ac">${scenes[i][1]}</g></svg><h3>${s.n}</h3></button><p class="lane me"><small>I own</small>${s.me}</p><p class="lane ai"><small>Automated</small>${s.ai}</p></div>`).join('');
 $('#lanes').addEventListener('change',e=>track.dataset.lane=e.target.value);
 const stns=$$('.stn',track);let at=-1,timer=0;
-const stand=(i,spot)=>{at=i;stns.forEach((s,j)=>s.classList.toggle('on',i===j));track.classList.toggle('spot',spot&&i>=0);track.style.setProperty('--go',i<0?'0%':i*25+'%');
- cap.innerHTML=i<0?'Select a station, or take the walk.':`<b>${stations[i].n}.</b> I own: ${stations[i].me[0].toLowerCase()+stations[i].me.slice(1)}. Automated: ${stations[i].ai[0].toLowerCase()===stations[i].ai[0]?stations[i].ai:(/^x?[A-Z]{2}/.test(stations[i].ai)?stations[i].ai:stations[i].ai[0].toLowerCase()+stations[i].ai.slice(1))}.`};
+const LOOP='<b>Then round again.</b> What I measure at the end picks the next gap to find.';
+const stand=(i,spot)=>{at=i;stns.forEach((s,j)=>{s.classList.toggle('on',i===j);$('button',s).setAttribute('aria-pressed',i===j)});track.classList.toggle('spot',!!spot&&i>=0);
+ const s=stations[i];cap.innerHTML=s?`<b>${s.n}.</b> See it in a real project: <a href="#${s.k}">${C[s.k].title}</a>`:LOOP};
 const halt=(clear)=>{clearTimeout(timer);timer=0;walk.textContent='Walk me through it';track.classList.remove('spot');if(clear)stand(-1)};
-const step=i=>{if(i>=stns.length){halt();cap.innerHTML='<b>Then round again.</b> What the last station measures decides the next gap to find.';return}
+const step=i=>{if(i>=stns.length){halt(true);return}
  stand(i,true);if(innerWidth<860)stns[i].scrollIntoView({block:'center',behavior:FX.still()?'auto':'smooth'});timer=setTimeout(step,4200,i+1)};
 walk.onclick=()=>{if(timer)return halt();walk.textContent='Stop the walk';step(0)};
 track.onclick=e=>{const b=e.target.closest('button');if(b){halt();stand(+b.dataset.i===at?-1:+b.dataset.i)}};

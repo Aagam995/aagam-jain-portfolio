@@ -3,12 +3,20 @@ const ST={u:'In use',a:'Actual',e:'Estimate',p:'Projected',v:'Provisional',f:'Fo
 const stc=k=>k==='a'||k==='l'||k==='u'?'a':(k==='e'?'e':'p');
 const badge=k=>`<span class="st ${stc(k)}">${ST[k]}</span>`;
 const bars=rows=>`<div class="mini">${rows.map(r=>`<div class="br"><span>${r[0]}</span><span class="bar"><i class="${r[3]||''}" style="width:${r[1]}%"></i></span><span class="v">${r[2]}</span></div>`).join('')}</div>`;
+/* How I run a project: one continuous line. Each piece enters at the left edge and leaves at the right, so five of them join up.
+   First item: the line. Second item: the solid accent. Decorative: the words carry the meaning. */
+const scenes=[
+ ['M0 90H28L50.3 67.7A25 25 0 0 0 85.7 32.3 25 25 0 0 0 50.3 67.7 25 25 0 0 0 68 75C84 75 88 90 104 90H201','<circle cx="68" cy="50" r="8"/>'],
+ ['M0 90H14V46H46V90H14H58V46H90V90H58H102V46H134V90H102H201','<rect x="65" y="53" width="18" height="30" rx="3"/>'],
+ ['M0 90H20V30A8 8 0 0 1 28 22H100A8 8 0 0 1 108 30V90H20H201','<path d="M54 41v30l25-15z"/>'],
+ ['M0 90H62A34 34 0 1 0 61.9 90H201','<path class="tick" d="M47 57l11 11 20-23"/>'],
+ ['M0 90H14L42 60 64 73 106 26','<circle cx="106" cy="26" r="9"/>']];
 const stations=[
- {n:'Find the gap',me:'Choose the topic learners struggle with most',ai:'Helpdesk analysis in half a day, not several'},
- {n:'Storyboard',me:'Set objectives and structure, agree them with experts',ai:'First drafts in a fixed team format'},
- {n:'Build',me:'Interaction design, scenarios and every final fix',ai:'Video, safe screen replicas and course code, faster'},
- {n:'Review',me:'Accessibility judgement and screen-reader checks',ai:'A keyboard-user review in 40 minutes'},
- {n:'Measure',me:'Prove impact in business data, decide what\u2019s next',ai:'xAPI and support data turned into charts'}];
+ {n:'Find the gap',k:'helpdesk',me:'Choose the topic learners struggle with most',ai:'Helpdesk analysis in half a day, not several'},
+ {n:'Storyboard',k:'course-player',me:'Set objectives and structure, agree them with experts',ai:'First drafts in a fixed team format'},
+ {n:'Build',k:'explainer',me:'Interaction design, scenarios and every final fix',ai:'Video, safe screen replicas and course code, faster'},
+ {n:'Review',k:'lx-review',me:'Accessibility judgement and screen-reader checks',ai:'A keyboard-user review in 40 minutes'},
+ {n:'Measure',k:'helpdesk',me:'Prove impact in business data, decide what\u2019s next',ai:'xAPI and support data turned into charts'}];
 const proof=[
  {n:'40%',l:'fewer helpdesk queries on a topic, the quarter after launch',h:'helpdesk',b:[100,60]},
  {n:'6 days',l:'to make an explainer video with my new workflow, down from an estimated 11 to 13',h:'explainer',b:[100,46]},

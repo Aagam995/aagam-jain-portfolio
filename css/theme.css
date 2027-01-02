@@ -7,7 +7,7 @@
 .mesh i:nth-child(2){background:radial-gradient(closest-side,rgb(34 66 112/.52),transparent)}
 .mesh i:nth-child(3){background:radial-gradient(closest-side,rgb(108 28 56/.46),transparent)}
 .lit::after{background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgb(255 170 195/.12),transparent 70%)}
-.orb{--o:#6e5c62}.orb.hot,.stn.on .node{--o:#bf2f55}
+.orb{--o:#6e5c62}.orb.hot{--o:#bf2f55}
 html:not(.rt) .pill{background:rgb(34 23 27/.76)}
 .sw[aria-checked=true] i{background:#cf3a63}
 .teaser{background:linear-gradient(120deg,var(--glass2) 40%,rgb(124 26 60/.62))}
