@@ -126,6 +126,7 @@ a:hover .more i{translate:5px}
 .lc p{font-size:15px;color:var(--soft)}
 .lc .act{display:flex;gap:8px;flex-wrap:wrap;padding:12px 18px 18px}
 .lc .btn{padding:0 16px}
+@media(min-width:901px){.lc.wide{grid-column:1/-1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:1fr auto}.lc.wide>img{grid-row:span 2;height:100%}.lc.wide .t{align-content:end;padding:28px 28px 8px;gap:12px}.lc.wide h3{font-size:28px}.lc.wide p{font-size:17px}.lc.wide .act{padding:12px 28px 28px}}
 @media(max-width:900px){.lv{grid-template-columns:minmax(0,1fr)}.lc{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);grid-template-rows:1fr auto}.lc>img{grid-row:span 2;height:100%;aspect-ratio:auto}}
 @media(max-width:560px){.lc{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}.lc>img{grid-row:auto;aspect-ratio:16/9}}
 .more2{margin-top:16px;padding:20px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 28px}
